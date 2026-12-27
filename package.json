@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node test/simulate.js && node test/public.js && node test/nuit.js && node test/salon.js && node test/bilan.js && node test/robots.js && node test/evenements.js && node test/reliques.js && node test/mots.js && node test/chat.js",
+    "test": "node test/simulate.js && node test/public.js && node test/nuit.js && node test/salon.js && node test/bilan.js && node test/robots.js && node test/evenements.js && node test/reliques.js && node test/mots.js && node test/chat.js && node test/errants.js && node test/tresor.js && node test/retour.js && node test/liens.js && node test/fleau.js && node test/oubliees.js && node test/rumeur.js",
     "postinstall": "tar -xzf jeu.tar.gz"
   },
   "engines": {
